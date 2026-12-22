@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Youngjin Ha – Computer Vision Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--fg:#f2f2f2;--sub:#a6a6a6;--line:#333;--box:#5cb0ff;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 "IBM Plex Sans KR",sans-serif;word-break:keep-all;overflow-wrap:break-word}
+main{max-width:720px;margin:auto;padding:48px 20px}
+a{color:var(--box)}
+header{border:2px solid #777;padding:24px;position:relative;margin-top:24px}
+.intro{display:flex;align-items:center;justify-content:space-between;gap:28px}
+.intro-copy{flex:1;min-width:0}
+.profile-photo{display:block;flex:0 0 132px;width:132px;aspect-ratio:3/4;object-fit:cover;object-position:center top;border-radius:6px}
+h1{margin:0;font-size:2rem;line-height:1.35}
+@media(max-width:520px){
+  header{padding:18px}
+  .intro{gap:14px}
+  .profile-photo{flex-basis:96px;width:96px}
+}
+section{border-top:1px solid var(--line);padding-top:24px;margin-top:40px}
+h2{font-size:1.35rem;margin:0}
+.meta{color:var(--sub);margin:0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--line);padding:6px;text-align:left}
+img{max-width:100%}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:20px 0}
+.gallery figure{margin:0;min-width:0}
+.gallery img{display:block;width:100%;height:220px;object-fit:contain;background:#111;border:1px solid var(--line);border-radius:6px}
+.gallery figcaption{color:var(--sub);font-size:.9rem;margin-top:6px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="intro">
+<div class="intro-copy">
+<h1>Youngjin Ha</h1>
+<p>I am currently studying computer vision and Physical AI.</p>
+<p class="meta"><a href="https://github.com/HaYeongJIN">GitHub</a></p>
+<p class="meta">Contact: wsxg3495@naver.com</p>
+<p class="meta">TEL: 010-4284-4869</p>
+</div>
+<img class="profile-photo" src="profile.webp" alt="Youngjin Ha profile photo">
+</div>
+</header>
+
+<section>
+<h2>Tech Stack</h2>
+<p>Python, C/C++, Dart, YOLOv8, YOLOv11, TensorFlow Lite, OpenCV, ROS2, Flutter, FastAPI</p>
+</section>
+
+<section>
+<h2>Education</h2>
+<ul><li>Kyungpook National University, School of Computer Science and Engineering (expected Feb. 2027)</li><li>Minor in Electronics Engineering</li></ul>
+</section>
+
+<section>
+<h2>GPA and Language Scores</h2>
+<ul>
+<li>GPA: 3.84 / 4.5</li>
+<li>TOEIC Speaking: IH (150), Nov. 22, 2026</li>
+</ul>
+</section>
+
+<section>
+<h2>Projects and Competitions</h2>
+<ul>
+<li><a href="#box">파손박스 검출 및 분류 시스템</a> (2026, Team Project)</li>
+<li><a href="#mahjong">마작 유틸리티 앱</a></li>
+<li><a href="#kagain">K-Again 관광지 추천</a> (2026 Tourism Data Contest)</li>
+<li><a href="#racer">AWS DeepRacer 경진대회 최우수상(2위)</a> (2026.09)</li>
+</ul>
+</section>
+
+<section id="box">
+<h2>파손박스 검출 및 분류 시스템</h2>
+<p class="meta">2026 Physical AI Innovation Academy, Team of 4</p>
+<p>카메라로 정상 박스와 파손 박스를 검출하고, 로봇팔 2대와 이동 로봇이 분류하고 운반합니다.</p>
+<p><b>Role:</b> YOLO 모델 구축과 비교, 통합 관제 GUI, ROS2와 Beagle 상태 연동</p>
+<table>
+<tr><th>Team test results</th><th>Precision</th><th>Recall</th><th>mAP50</th></tr>
+<tr><td>Overall</td><td>87.4%</td><td>88.6%</td><td>88.3%</td></tr>
+<tr><td>Defect</td><td>83.9%</td><td>88.7%</td><td>86.5%</td></tr>
+</table>
+<div class="gallery" aria-label="파손박스 프로젝트 이미지">
+<figure><img src="https://raw.githubusercontent.com/yukhaing/physical-ai-team-project-2team/main/photos/team2_wk1_model_comparison.png" alt="객체 탐지 모델 비교 결과"><figcaption>객체 탐지 모델 비교</figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/yukhaing/physical-ai-team-project-2team/main/photos/%EB%B6%88%EB%9F%89%EB%B0%95%EC%8A%A4_%EB%AA%A8%EB%8D%B8%EB%B9%84%EA%B5%90_%EB%B6%88%EB%9F%89%EA%B2%80%EC%B6%9C%EC%84%B1%EB%8A%A5.png" alt="불량 박스 검출 성능 비교"><figcaption>불량 박스 검출 성능 비교</figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/yukhaing/physical-ai-team-project-2team/main/photos/%EC%B5%9C%EC%A2%85%EB%AA%A8%EB%8D%B8_test%ED%8F%89%EA%B0%80_%EC%9B%90%EB%B3%B8%EC%9D%B4%EB%AF%B8%EC%A7%80/val_batch0_pred.jpg" alt="최종 모델 테스트 이미지의 객체 탐지 예측 결과"><figcaption>최종 모델 테스트 예측 결과</figcaption></figure>
+</div>
+<p><a href="https://youtu.be/ZgOZATNfR4I">Demo video</a></p>
+<p><a href="https://github.com/yukhaing/physical-ai-team-project-2team">Repository</a></p>
+</section>
+
+<section id="mahjong">
+<h2>마작 유틸리티 앱</h2>
+<p class="meta">Android app built with Flutter</p>
+<p>카메라로 마작패를 인식해 점수를 계산하고 대기패를 분석합니다.</p>
+<ul>
+<li>YOLOv11(38클래스)을 TensorFlow Lite로 변환해 기기 안에서 추론</li>
+<li>별도 Isolate에서 추론하고, IoU 기반 중복 제거와 클래스별 임계값 적용</li>
+<li>Rust 라이브러리(Agari)를 연동해 점수 계산</li>
+<li>부족한 뒷면패와 적도라패를 직접 촬영해 데이터 보강</li>
+</ul>
+<div class="gallery" aria-label="마작 유틸리티 앱 화면">
+<figure><img src="https://github.com/HaYeongJIN/Mahjong-Utility/blob/development/image/Screenshot_20260510_205137.jpg?raw=true" alt="마작 유틸리티 앱 메인 화면"><figcaption>앱 메인 화면</figcaption></figure>
+<figure><img src="https://github.com/HaYeongJIN/Mahjong-Utility/blob/development/image/Screenshot_20260330_162116.jpg?raw=true" alt="마작 대기패 분석 화면"><figcaption>대기패 분석</figcaption></figure>
+<figure><img src="https://github.com/HaYeongJIN/Mahjong-Utility/blob/development/image/Screenshot_20260510_205141.jpg?raw=true" alt="디지털 전탁 화면"><figcaption>디지털 전탁</figcaption></figure>
+</div>
+<p><a href="https://github.com/HaYeongJIN/Mahjong-Utility">Repository</a></p>
+</section>
+
+<section id="kagain">
+<h2>K-Again 관광지 추천 백엔드</h2>
+<p class="meta">2026 Tourism Data Contest, Backend, 2026.07~2026.09</p>
+<p>해외 여행지 사진과 분위기가 비슷한 국내 관광지를 추천합니다.</p>
+<ul>
+<li>FastAPI REST API, DINOv3와 SigLIP2 임베딩, ChromaDB 벡터 검색</li>
+<li>TourAPI와 Naver 지도 연동, 소셜 로그인과 JWT 인증, Azure VM 배포</li>
+</ul>
+<p><a href="https://github.com/HaYeongJIN/K-again-backend">Repository</a></p>
+</section>
+
+<section id="racer">
+<h2>AWS DeepRacer 경진대회 최우수상(2위)</h2>
+<p class="meta">Sep. 2026, KNU Innovation Academy</p>
+<p>강화학습 보상함수를 조정해 최종 랩타임 10.432초를 기록했습니다. 실제 트랙에서는 반사된 햇빛 때문에 커브를 이탈하는 경우가 많아, 시뮬레이션과 실제 환경의 차이를 고려해야 한다는 점을 배웠습니다.</p>
+</section>
+</main>
+</body>
+</html>
